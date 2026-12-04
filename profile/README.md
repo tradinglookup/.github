@@ -1,17 +1,42 @@
 # TradingLookup
 
-We publish the numbers trading firms put out about themselves, cleaned into tables you can download, cite and check against the original.
+Independent read-only financial data directory maintained by Alexander Burnett and Sydney Stones. We publish dated, primary-source datasets on proprietary trading firms, retail CFD broker loss rates, crypto exchange regulatory status, economic release schedules, and global stock exchange trading hours.
 
-| Series | What it records | Where |
+Current open-data mirror release: `v2026.12.0` (December 2026, snapshot 2026-12-04, 122 files, 134,750 CSV rows, CC BY 4.0).
+
+## Public Resources
+
+| Resource | Endpoint or Repository | Purpose |
 |---|---|---|
-| CFD loss-rate series | Share of retail accounts losing money, from each provider's own risk warning: 31 providers as of 6 Oct 2026 (provisional) | [CFD loss rates](https://tradinglookup.com/brokers/cfd-loss-rates/) |
-| Crowd Gauge | Trader positioning across 20 markets, built from CFTC Commitments of Traders reports (as of 9 Oct 2026) | [Crowd Gauge](https://tradinglookup.com/data/crowd-gauge/) |
-| Economic calendar | Release dates copied from official statistics schedules: 178 events as of 14 Oct 2026 | [Economic calendar](https://tradinglookup.com/economic-calendar/) |
+| Canonical Data Hub | https://tradinglookup.com/data/ | Download verified CC BY 4.0 CSV and JSON tables |
+| Public Data Mirror | https://github.com/tradinglookup/data | Versioned CSV/JSON release snapshots with SHA-256 checksums |
+| Read-Only MCP Server | https://tradinglookup.com/mcp | Unauthenticated Streamable HTTP MCP server for AI agents |
+| Directory-Clean MCP | https://tradinglookup.com/mcp/directory | 16 read-only tools with zero promo codes or referral strings |
+| OpenAPI 3.1 Spec | https://tradinglookup.com/openapi.json | Machine-readable schema for REST and GPT integrations |
+| Academic Citations | https://tradinglookup.com/academic-citations/ | Live Zenodo DOIs, Harvard Dataverse DOI, BibTeX, and RIS |
+| University Kit | https://tradinglookup.com/for-universities/ | Affiliate-free CC BY 4.0 teaching datasets and Colab starters |
+| Embed Kit | https://tradinglookup.com/embed-kit/ | Free zero-JS SVG badges, charts, Atom feeds, and iCalendar |
 
-**Download the files:** [GitHub (CSV + schema)](https://github.com/tradinglookup/data) · [Kaggle](https://www.kaggle.com/datasets/tradinglookup/cfd-retail-loss-rates-by-provider-2018-2026) · [Hugging Face](https://huggingface.co/datasets/TradingLookup/cfd-loss-rates)
+## Research Highlights
 
-**Reuse:** licensed CC BY 4.0. Name TradingLookup as the source and link to the page you drew from.
+- **Zero Paid Placements:** Rankings, cost-to-funded tables, and Fine Print Index scores cannot be bought.
+- **Monte Carlo Pass Probability Study:** 44,400,000 simulated paths across 148 prop firms (rules as of 2026-11-25).
+- **Archival DOIs:** Zenodo CFD Series (`10.5281/zenodo.23735499`), US Futures Prop Ledger (`10.5281/zenodo.24400023`), and Harvard Dataverse (`10.7910/DVN/MN9PYC`).
 
-**Corrections:** email hello@tradinglookup.com with the row and the source you think is right.
+## Connect via MCP
 
-Site: [tradinglookup.com](https://tradinglookup.com)
+```json
+{
+  "mcpServers": {
+    "tradinglookup": {
+      "url": "https://tradinglookup.com/mcp/directory"
+    }
+  }
+}
+```
+
+## License and Risk Notice
+
+Open datasets are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage.
+
+Data only, not financial advice. Verified by TradingLookup.
