@@ -2,7 +2,7 @@
 
 Independent read-only financial data directory maintained by Alexander Burnett and Sydney Stones. We publish dated, primary-source datasets on proprietary trading firms, retail CFD broker loss rates, crypto exchange regulatory status, economic release schedules, and global stock exchange trading hours.
 
-Current open-data mirror release: `v2026.12.0` (December 2026, snapshot 2026-12-04, 122 files, 134,750 CSV rows, CC BY 4.0).
+Current open-data mirror release: `v2026.12.1` (December 2026, snapshot 2026-12-08, 124 files, 136,668 CSV rows, CC BY 4.0).
 
 ## Public Resources
 
@@ -10,8 +10,8 @@ Current open-data mirror release: `v2026.12.0` (December 2026, snapshot 2026-12-
 |---|---|---|
 | Canonical Data Hub | https://tradinglookup.com/data/ | Download verified CC BY 4.0 CSV and JSON tables |
 | Public Data Mirror | https://github.com/tradinglookup/data | Versioned CSV/JSON release snapshots with SHA-256 checksums |
-| Read-Only MCP Server | https://tradinglookup.com/mcp | Unauthenticated Streamable HTTP MCP server for AI agents |
-| Directory-Clean MCP | https://tradinglookup.com/mcp/directory | 16 read-only tools with zero promo codes or referral strings |
+| Read-Only MCP Server | https://tradinglookup.com/mcp | 19 read-only tools via unauthenticated Streamable HTTP for AI agents |
+| Directory-Clean MCP | https://tradinglookup.com/mcp/directory | 18 read-only tools with zero promo codes or referral strings |
 | OpenAPI 3.1 Spec | https://tradinglookup.com/openapi.json | Machine-readable schema for REST and GPT integrations |
 | Academic Citations | https://tradinglookup.com/academic-citations/ | Live Zenodo DOIs, Harvard Dataverse DOI, BibTeX, and RIS |
 | University Kit | https://tradinglookup.com/for-universities/ | Affiliate-free CC BY 4.0 teaching datasets and Colab starters |
