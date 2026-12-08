@@ -23,6 +23,15 @@ Current open-data mirror release: `v2026.12.1` (December 2026, snapshot 2026-12-
 - **Monte Carlo Pass Probability Study:** 44,400,000 simulated paths across 148 prop firms (rules as of 2026-11-25).
 - **Archival DOIs:** Zenodo CFD Series (`10.5281/zenodo.23735499`), US Futures Prop Ledger (`10.5281/zenodo.24400023`), and Harvard Dataverse (`10.7910/DVN/MN9PYC`).
 
+## Canonical Deep Hubs
+
+- [US Futures Prop Firms](https://tradinglookup.com/prop-firms/us-futures/) — Verified evaluation fees, activation fees, drawdown rules, and Fine Print Index scores
+- [Forex Prop Firms](https://tradinglookup.com/prop-firms/forex/) — Forex/CFD prop firm pricing, targets, loss limits, and restrictive-clause audits
+- [Payout Rules](https://tradinglookup.com/prop-firms/payout-rules/) — Payout splits, minimum withdrawal thresholds, schedules, and consistency caps
+- [Pass Probability Study](https://tradinglookup.com/prop-firms/pass-probability-study/) — 44.4M-path Monte Carlo pass and first-payout cost benchmarks across 148 firms
+- [Prop Firm Side-by-Side Compare](https://tradinglookup.com/prop-firms/compare/) — Head-to-head fee, drawdown, consistency, and rule comparison without paid rankings
+- [Trading Journals Compared](https://tradinglookup.com/trading-tools/trading-journals/) — Broker compatibility, import methods, pricing, and feature comparison for trade journals
+
 ## Connect via MCP
 
 ```json
