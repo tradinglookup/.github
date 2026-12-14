@@ -30,6 +30,7 @@ Current open-data mirror release: `v2026.12.1` (December 2026, snapshot 2026-12-
 - [Payout Rules](https://tradinglookup.com/prop-firms/payout-rules/) — Payout splits, minimum withdrawal thresholds, schedules, and consistency caps
 - [Pass Probability Study](https://tradinglookup.com/prop-firms/pass-probability-study/) — 44.4M-path Monte Carlo pass and first-payout cost benchmarks across 148 firms
 - [Prop Firm Side-by-Side Compare](https://tradinglookup.com/prop-firms/compare/) — Head-to-head fee, drawdown, consistency, and rule comparison without paid rankings
+- [Prop Firm Calculators & Tools](https://tradinglookup.com/prop-firms/tools/) — Interactive lot size, drawdown, consistency, true cost, payout, and pass-probability calculators
 - [Trading Journals Compared](https://tradinglookup.com/trading-tools/trading-journals/) — Broker compatibility, import methods, pricing, and feature comparison for trade journals
 
 ## Connect via MCP
